@@ -3,10 +3,12 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Quantitative_Finance-000000?style=for-the-badge&logo=chart-line&logoColor=white">
   <img src="https://img.shields.io/badge/High_Stakes_Trading-000000?style=for-the-badge&logo=chart-line&logoColor=white">
-  <img src="https://img.shields.io/badge/Mobile_Development-000000?style=for-the-badge&logo=apple&logoColor=white">
+  <img src="https://img.shields.io/badge/Financial_Developer-000000?style=for-the-badge&logo=chart-line&logoColor=white">
+  <img src="https://img.shields.io/badge/Data_Systems-000000?style=for-the-badge&logo=database&logoColor=white">
+  <img src="https://img.shields.io/badge/Mobile_Development-000000?style=for-the-badge">
 </p>
 
-> `2nd Year · Mobile Technologies` — Building financial systems across desktop terminals and native mobile.
+> `market data → signal → execution` — financial systems, end to end.
 
 ---
 
