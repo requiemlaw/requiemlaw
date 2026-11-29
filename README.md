@@ -27,10 +27,10 @@
   <img src="https://img.shields.io/badge/Swift_Charts-000000?style=flat-square&logo=swift&logoColor=white">
   <img src="https://img.shields.io/badge/MVVM-000000?style=flat-square&logo=apple&logoColor=white">
   <img src="https://img.shields.io/badge/PineScript-2962FF?style=flat-square&logo=tradingview&logoColor=white">
-  <img src="https://img.shields.io/badge/CyberSecurity-000000?style=flat-square&logo=linux&logoColor=white">
-  <img src="https://img.shields.io/badge/Networking-000000?style=flat-square">
+  <img src="https://img.shields.io/badge/CyberSecurity-000000?style=flat-square&logo=hackthebox&logoColor=white">
+  <img src="https://img.shields.io/badge/Networking-000000?style=flat-square&logo=hackthebox&logoColor=white">
   <img src="https://img.shields.io/badge/CTF-000000?style=flat-square&logo=hackthebox&logoColor=white">
-  <img src="https://img.shields.io/badge/Exploit_Analysis-000000?style=flat-square&logo=terminal&logoColor=white">
+  <img src="https://img.shields.io/badge/Exploit_Analysis-000000?style=flat-square&logo=hackthebox&logoColor=white">
 </p>
 
 ---
