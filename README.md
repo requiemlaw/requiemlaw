@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Mobile_Development-000000?style=for-the-badge">
 </p>
 
-> `market data → signal → execution` — financial systems, end to end.
+> `ΔP/Δt → σ → E[R]` — signal extraction under uncertainty.
 
 ---
 
