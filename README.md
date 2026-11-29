@@ -3,25 +3,36 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Quantitative_Finance-000000?style=for-the-badge&logo=chart-line&logoColor=white">
   <img src="https://img.shields.io/badge/High_Stakes_Trading-000000?style=for-the-badge&logo=chart-line&logoColor=white">
+  <img src="https://img.shields.io/badge/Mobile_Development-000000?style=for-the-badge&logo=apple&logoColor=white">
 </p>
+
+> `2nd Year · Mobile Technologies` — Building financial systems across desktop terminals and native mobile.
 
 ---
 
 ### Technical Stack
 <p align="left">
+  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white">
+  <img src="https://img.shields.io/badge/SwiftUI-000000?style=flat-square&logo=swift&logoColor=white">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white">
   <img src="https://img.shields.io/badge/API-Binance_%26_Yahoo-FFD700?style=flat-square&logo=data-can&logoColor=black">
+  <img src="https://img.shields.io/badge/Swift_Charts-000000?style=flat-square&logo=swift&logoColor=white">
+  <img src="https://img.shields.io/badge/MVVM-000000?style=flat-square&logo=apple&logoColor=white">
   <img src="https://img.shields.io/badge/PineScript-2962FF?style=flat-square&logo=tradingview&logoColor=white">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
 </p>
 
-### Featured Project: Requiem Finance Base & Requiem-HBYS
-Requiem Finance Base is a market terminal developed for efficient tracking of primary financial assets. The project focuses on providing a centralized, low-latency dashboard for monitoring specific equity, stocks, cryptocurrency, and commodity markets.
+---
 
+### Featured Project: Requiem Portfolio — iOS
+A SwiftUI portfolio tracker for equities, crypto, funds and commodities — live Binance market data, MVVM architecture, Swift Charts visualizations. Built and verified via GitHub Actions macOS CI.
 
-
+https://github.com/requiemlaw/RequiemPortfolio (🌟 NEW)
+<br>
 https://github.com/requiemlaw/Requiem-Finance-Base (🌟)
 <br>
 https://github.com/requiemlaw/Requiem-HBYS (🌟)
@@ -31,8 +42,12 @@ https://github.com/requiemlaw/Requiem-Markowitz-Model (Must Visit)
 https://github.com/requiemlaw/RequiemHiddenAttractorVisual (Also Visit)
 
 <p align="left">
+  <a href="https://github.com/requiemlaw/RequiemPortfolio">
+    <img src="https://img.shields.io/badge/View_iOS_App-000000?style=for-the-badge&logo=github&logoColor=white" alt="View iOS App">
+  </a>
+  &nbsp;
   <a href="https://github.com/requiemlaw/Requiem-Finance-Base">
-    <img src="https://img.shields.io/badge/View_Project-000000?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
+    <img src="https://img.shields.io/badge/View_Terminal-000000?style=for-the-badge&logo=github&logoColor=white" alt="View Terminal">
   </a>
 </p>
 
@@ -41,3 +56,25 @@ https://github.com/requiemlaw/RequiemHiddenAttractorVisual (Also Visit)
 </p>
 
 ---
+
+### The Requiem Ecosystem
+<p align="left">
+  <a href="https://github.com/requiemlaw/Requiem-Finance-Base"><img src="https://img.shields.io/badge/Requiem--Finance--Base-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"></a>
+  <a href="https://github.com/requiemlaw/Requiem-Depth-Risk-Station"><img src="https://img.shields.io/badge/Requiem--Depth--Risk--Station-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"></a>
+  <a href="https://github.com/requiemlaw/Requiem-Intermarket-Nexus"><img src="https://img.shields.io/badge/Requiem--Intermarket--Nexus-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white"></a>
+  <a href="https://github.com/requiemlaw/RequiemLedger"><img src="https://img.shields.io/badge/RequiemLedger-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"></a>
+  <a href="https://github.com/requiemlaw/RequiemHiddenAttractorVisual"><img src="https://img.shields.io/badge/HiddenAttractorVisual-Python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
+  <a href="https://github.com/requiemlaw/RequiemFonTahmini"><img src="https://img.shields.io/badge/RequiemFonTahmini-Python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
+</p>
+
+### Activity
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=requiemlaw&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Stats">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=requiemlaw&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Streak">
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=requiemlaw&color=000000&style=flat-square" alt="Profile views">
+</p>
