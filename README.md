@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Mobile_Development-000000?style=for-the-badge">
 </p>
 
-> finding signal in the noise — markets, instruments, systems.
+> someone's stop-loss is my entry price.
 
 ---
 
@@ -71,8 +71,8 @@ https://github.com/requiemlaw/RequiemHiddenAttractorVisual (Also Visit)
 
 ### Activity
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=requiemlaw&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=requiemlaw&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Top Languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=requiemlaw&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="62%" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=requiemlaw&layout=compact&theme=tokyonight&hide_border=true" width="35%" alt="Top Languages">
 </p>
 
 ### Currently
@@ -80,10 +80,6 @@ https://github.com/requiemlaw/RequiemHiddenAttractorVisual (Also Visit)
   <img src="https://img.shields.io/badge/Building-RequiemPortfolio-000000?style=flat-square&logo=swift&logoColor=white">
   <img src="https://img.shields.io/badge/Exploring-Market_Microstructure-000000?style=flat-square&logo=chart-line&logoColor=white">
   <img src="https://img.shields.io/badge/Next-SwiftUI_%2B_Live_Data-000000?style=flat-square">
-</p>
-
-<p align="center">
-  <sub>shipping systems, not slides</sub>
 </p>
 
 ---
