@@ -69,14 +69,15 @@ https://github.com/requiemlaw/RequiemHiddenAttractorVisual (Also Visit)
   <a href="https://github.com/requiemlaw/RequiemFonTahmini"><img src="https://img.shields.io/badge/RequiemFonTahmini-Python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
 </p>
 
-### Activity
+### Currently
+<p align="left">
+  <img src="https://img.shields.io/badge/Building-RequiemPortfolio-000000?style=flat-square&logo=swift&logoColor=white">
+  <img src="https://img.shields.io/badge/Exploring-Market_Microstructure-000000?style=flat-square&logo=chart-line&logoColor=white">
+  <img src="https://img.shields.io/badge/Next-SwiftUI_%2B_Live_Data-000000?style=flat-square">
+</p>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=requiemlaw&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Stats">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=requiemlaw&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Streak">
+  <sub>shipping systems, not slides</sub>
 </p>
 
 ---
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=requiemlaw&color=000000&style=flat-square" alt="Profile views">
-</p>
