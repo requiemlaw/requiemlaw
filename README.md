@@ -47,12 +47,12 @@ https://github.com/requiemlaw/Requiem-Markowitz-Model (Must Visit)
 https://github.com/requiemlaw/RequiemHiddenAttractorVisual (Also Visit)
 
 <p align="left">
-  <a href="https://github.com/requiemlaw/RequiemPortfolio">
-    <img src="https://img.shields.io/badge/View_iOS_App-000000?style=for-the-badge&logo=github&logoColor=white" alt="View iOS App">
-  </a>
-  &nbsp;
   <a href="https://github.com/requiemlaw/Requiem-Finance-Base">
     <img src="https://img.shields.io/badge/View_Terminal-000000?style=for-the-badge&logo=github&logoColor=white" alt="View Terminal">
+  </a>
+  &nbsp;
+  <a href="https://github.com/requiemlaw/RequiemPortfolio">
+    <img src="https://img.shields.io/badge/View_iOS_App-000000?style=for-the-badge&logo=github&logoColor=white" alt="View iOS App">
   </a>
 </p>
 
