@@ -27,8 +27,8 @@
   <img src="https://img.shields.io/badge/Swift_Charts-000000?style=flat-square&logo=swift&logoColor=white">
   <img src="https://img.shields.io/badge/MVVM-000000?style=flat-square&logo=apple&logoColor=white">
   <img src="https://img.shields.io/badge/PineScript-2962FF?style=flat-square&logo=tradingview&logoColor=white">
-  <img src="https://img.shields.io/badge/CyberSecurity-000000?style=flat-square&logo=kali&logoColor=white">
-  <img src="https://img.shields.io/badge/CTF-000000?style=flat-square&logo=kali&logoColor=white">
+  <img src="https://img.shields.io/badge/CyberSecurity-000000?style=flat-square&logo=hackthebox&logoColor=white">
+  <img src="https://img.shields.io/badge/CTF-000000?style=flat-square&logo=hackthebox&logoColor=white">
 </p>
 
 ---
