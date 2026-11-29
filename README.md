@@ -5,8 +5,8 @@
   <img src="https://img.shields.io/badge/High_Stakes_Trading-000000?style=for-the-badge&logo=chart-line&logoColor=white">
   <img src="https://img.shields.io/badge/Financial_Developer-000000?style=for-the-badge&logo=chart-line&logoColor=white">
   <img src="https://img.shields.io/badge/Data_Systems-000000?style=for-the-badge&logo=database&logoColor=white">
-  <img src="https://img.shields.io/badge/Mobile_Development-000000?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Cyber_Security-000000?style=for-the-badge&logo=hackthebox&logoColor=white">
+  <img src="https://img.shields.io/badge/Mobile_Development-000000?style=for-the-badge&logo=googleplay&logoColor=white">
+  <img src="https://img.shields.io/badge/Cyber_Security-000000?style=for-the-badge&logo=kali&logoColor=white">
 </p>
 
 > someone's stop-loss is my entry price.
@@ -27,10 +27,8 @@
   <img src="https://img.shields.io/badge/Swift_Charts-000000?style=flat-square&logo=swift&logoColor=white">
   <img src="https://img.shields.io/badge/MVVM-000000?style=flat-square&logo=apple&logoColor=white">
   <img src="https://img.shields.io/badge/PineScript-2962FF?style=flat-square&logo=tradingview&logoColor=white">
-  <img src="https://img.shields.io/badge/CyberSecurity-000000?style=flat-square&logo=hackthebox&logoColor=white">
-  <img src="https://img.shields.io/badge/Networking-000000?style=flat-square&logo=hackthebox&logoColor=white">
-  <img src="https://img.shields.io/badge/CTF-000000?style=flat-square&logo=hackthebox&logoColor=white">
-  <img src="https://img.shields.io/badge/Exploit_Analysis-000000?style=flat-square&logo=hackthebox&logoColor=white">
+  <img src="https://img.shields.io/badge/CyberSecurity-000000?style=flat-square&logo=kali&logoColor=white">
+  <img src="https://img.shields.io/badge/CTF-000000?style=flat-square&logo=kali&logoColor=white">
 </p>
 
 ---
