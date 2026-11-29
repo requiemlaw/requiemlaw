@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/High_Stakes_Trading-000000?style=for-the-badge&logo=chart-line&logoColor=white">
   <img src="https://img.shields.io/badge/Financial_Developer-000000?style=for-the-badge&logo=chart-line&logoColor=white">
   <img src="https://img.shields.io/badge/Data_Systems-000000?style=for-the-badge&logo=database&logoColor=white">
-  <img src="https://img.shields.io/badge/Mobile_Development-000000?style=for-the-badge&logo=googleplay&logoColor=white">
+  <img src="https://img.shields.io/badge/Mobile_Development-000000?style=for-the-badge">
   <img src="https://img.shields.io/badge/Cyber_Security-000000?style=for-the-badge&logo=kali&logoColor=white">
 </p>
 
