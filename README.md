@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Mobile_Development-000000?style=for-the-badge">
 </p>
 
-> `ΔP/Δt → σ → E[R]` — signal extraction under uncertainty.
+> finding signal in the noise — markets, instruments, systems.
 
 ---
 
@@ -67,6 +67,12 @@ https://github.com/requiemlaw/RequiemHiddenAttractorVisual (Also Visit)
   <a href="https://github.com/requiemlaw/RequiemLedger"><img src="https://img.shields.io/badge/RequiemLedger-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"></a>
   <a href="https://github.com/requiemlaw/RequiemHiddenAttractorVisual"><img src="https://img.shields.io/badge/HiddenAttractorVisual-Python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
   <a href="https://github.com/requiemlaw/RequiemFonTahmini"><img src="https://img.shields.io/badge/RequiemFonTahmini-Python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
+</p>
+
+### Activity
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=requiemlaw&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=requiemlaw&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Top Languages">
 </p>
 
 ### Currently
