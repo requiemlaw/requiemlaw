@@ -72,15 +72,6 @@ https://github.com/requiemlaw/RequiemHiddenAttractorVisual (Also Visit)
   <a href="https://github.com/requiemlaw/RequiemFonTahmini"><img src="https://img.shields.io/badge/RequiemFonTahmini-Python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
 </p>
 
-### Contributions
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/requiemlaw/requiemlaw/output/github-contribution-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/requiemlaw/requiemlaw/output/github-contribution-snake.svg">
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/requiemlaw/requiemlaw/output/github-contribution-snake.svg">
-  </picture>
-</p>
-
 ### Currently
 <p align="left">
   <img src="https://img.shields.io/badge/Building-RequiemPortfolio-000000?style=flat-square&logo=swift&logoColor=white">
