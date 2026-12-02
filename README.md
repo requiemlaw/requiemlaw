@@ -33,8 +33,8 @@
 
 ---
 
-### Featured Project: Requiem Portfolio — iOS
-A SwiftUI portfolio tracker for equities, crypto, funds and commodities — live Binance market data, MVVM architecture, Swift Charts visualizations. Built and verified via GitHub Actions macOS CI.
+### Featured Project: Requiem Finance Base
+A market terminal developed for efficient tracking of primary financial assets — a centralized, low-latency dashboard for monitoring equity, stocks, cryptocurrency and commodity markets.
 
 https://github.com/requiemlaw/RequiemPortfolio (🌟 NEW)
 <br>
@@ -72,10 +72,13 @@ https://github.com/requiemlaw/RequiemHiddenAttractorVisual (Also Visit)
   <a href="https://github.com/requiemlaw/RequiemFonTahmini"><img src="https://img.shields.io/badge/RequiemFonTahmini-Python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
 </p>
 
-### Activity
+### Contributions
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=requiemlaw&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="62%" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=requiemlaw&layout=compact&theme=tokyonight&hide_border=true" width="35%" alt="Top Languages">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/requiemlaw/requiemlaw/output/github-contribution-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/requiemlaw/requiemlaw/output/github-contribution-snake.svg">
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/requiemlaw/requiemlaw/output/github-contribution-snake.svg">
+  </picture>
 </p>
 
 ### Currently
