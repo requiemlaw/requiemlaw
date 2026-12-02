@@ -44,7 +44,6 @@ https://github.com/requiemlaw/Requiem-Markowitz-Model (Must Visit)
 <br>
 https://github.com/requiemlaw/RequiemHiddenAttractorVisual (Also Visit)
 <br>
-https://github.com/requiemlaw/RequiemPortfolio (Swift)
 
 <p align="left">
   <a href="https://github.com/requiemlaw/Requiem-Finance-Base">
