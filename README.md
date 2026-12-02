@@ -37,13 +37,14 @@
 A market terminal developed for efficient tracking of primary financial assets — a centralized, low-latency dashboard for monitoring equity, stocks, cryptocurrency and commodity markets.
 
 https://github.com/requiemlaw/Requiem-Finance-Base (🌟)
-https://github.com/requiemlaw/RequiemPortfolio (🌟)
 <br>
 https://github.com/requiemlaw/Requiem-HBYS (🌟)
 <br>
 https://github.com/requiemlaw/Requiem-Markowitz-Model (Must Visit)
 <br>
 https://github.com/requiemlaw/RequiemHiddenAttractorVisual (Also Visit)
+<br>
+https://github.com/requiemlaw/RequiemPortfolio (Swift)
 
 <p align="left">
   <a href="https://github.com/requiemlaw/Requiem-Finance-Base">
