@@ -5,17 +5,28 @@ on:
     - cron: "0 0 * * *" # her gün UTC 00:00
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   generate:
-    permissions:
-      contents: write
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-snake.svg
-            dist/github-contribution-snake-dark.svg
-          svg_options: |
-            --snake-colors=#58a6ff,#1f6feb,#388bfd,#79c0ff,#a5d6ff
+            github-contribution-snake.svg
+            github-contribution-snake-dark.svg
+          args: --snake-colors=#58a6ff,#1f6feb,#388bfd,#79c0ff,#a5d6ff
+
+      - name: Push SVGs to output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -b output
+          git add github-contribution-snake.svg github-contribution-snake-dark.svg
+          git commit -m "Update contribution snake" || exit 0
+          git push origin output --force
