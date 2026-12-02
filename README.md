@@ -36,9 +36,8 @@
 ### Featured Project: Requiem Finance Base
 A market terminal developed for efficient tracking of primary financial assets — a centralized, low-latency dashboard for monitoring equity, stocks, cryptocurrency and commodity markets.
 
-https://github.com/requiemlaw/RequiemPortfolio (🌟 NEW)
-<br>
 https://github.com/requiemlaw/Requiem-Finance-Base (🌟)
+https://github.com/requiemlaw/RequiemPortfolio (🌟)
 <br>
 https://github.com/requiemlaw/Requiem-HBYS (🌟)
 <br>
